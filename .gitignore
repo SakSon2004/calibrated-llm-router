@@ -1,0 +1,27 @@
+# Data & artifacts
+data/
+mlruns/
+mlartifacts/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables & secrets
+.env
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local agent config
+AGENTS.md
+.agents/
