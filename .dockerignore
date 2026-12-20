@@ -1,0 +1,11 @@
+.venv/
+data/raw/
+mlruns/
+*.db
+__pycache__/
+.git/
+notebooks/
+.pytest_cache/
+
+data/processed/features/
+data/processed/*.parquet
