@@ -27,3 +27,5 @@ AGENTS.md
 .agents/
 
 *.db
+
+models/
